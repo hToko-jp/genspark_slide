@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>生成AI比較：Gemini vs Copilot vs ChatGPT</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+    .slide-container {
+      width: 1280px;
+      min-height: 720px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 40px 60px;
+      background-color: #ffffff;
+    }
+    .title {
+      font-size: 48px;
+      font-weight: 700;
+      text-align: center;
+      color: #333333;
+      margin-bottom: 30px;
+    }
+    .cards-container {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 30px;
+    }
+    .card {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .card-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .card-title h3 {
+      font-size: 26px;
+      font-weight: 700;
+      margin: 0;
+    }
+    .card-logo {
+      height: 40px;
+      width: auto;
+    }
+    .section-title {
+      font-size: 20px;
+      font-weight: 600;
+      margin-top: 16px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .use-case-list {
+      margin-top: 0;
+      padding-left: 24px;
+    }
+    .use-case-list li {
+      margin-bottom: 8px;
+    }
+    .selection-guide {
+      background-color: #f5f7fa;
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 20px;
+    }
+    .selection-title {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .selection-points {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .selection-point {
+      flex: 1;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+    }
+    .gemini {
+      border-left: 4px solid #1A73E8;
+      background-color: rgba(26, 115, 232, 0.1);
+    }
+    .gemini-text {
+      color: #1A73E8;
+    }
+    .copilot {
+      border-left: 4px solid #6A5ACD;
+      background-color: rgba(106, 90, 205, 0.1);
+    }
+    .copilot-text {
+      color: #6A5ACD;
+    }
+    .chatgpt {
+      border-left: 4px solid #10A37F;
+      background-color: rgba(16, 163, 127, 0.1);
+    }
+    .chatgpt-text {
+      color: #10A37F;
+    }
+  </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="content">
+<h1 class="title">
+<p>各AIの強みと適した用途</p>
+</h1>
+<div class="cards-container">
+<div class="card gemini">
+<div class="card-title">
+<img alt="Google Gemini Logo" class="card-logo" src="https://page.gensparksite.com/slides_images/36eb35b840a854bf78fd60a87a0dbcc5.webp"/>
+<h3 class="gemini-text">Gemini</h3>
+</div>
+<div class="section-title gemini-text">
+<i class="fas fa-star"></i>
+<p>強み</p>
+</div>
+<ul>
+<li><p>検索連携と優れた情報収集能力</p></li>
+<li><p>マルチモーダル研究・分析の精度</p></li>
+<li><p>Google Workspaceとの深い統合</p></li>
+</ul>
+<div class="section-title gemini-text">
+<i class="fas fa-laptop"></i>
+<p>用途例</p>
+</div>
+<ul class="use-case-list">
+<li><p>市場・技術リサーチ、情報の要約</p></li>
+<li><p>画像/動画含む複雑な分析作業</p></li>
+<li><p>Gmail/Docsでの文書作成支援</p></li>
+<li><p>Googleサービスと連携した作業</p></li>
+</ul>
+</div>
+<div class="card copilot">
+<div class="card-title">
+<img alt="Microsoft Copilot Logo" class="card-logo" src="https://page.gensparksite.com/slides_images/593fdf6da8468d3e6cae1f206ac7ec05.webp"/>
+<h3 class="copilot-text">Copilot</h3>
+</div>
+<div class="section-title copilot-text">
+<i class="fas fa-star"></i>
+<p>強み</p>
+</div>
+<ul>
+<li><p>Microsoft 365との深い統合</p></li>
+<li><p>業務ワークフローの自動化能力</p></li>
+<li><p>企業向け導入の容易さと管理性</p></li>
+</ul>
+<div class="section-title copilot-text">
+<i class="fas fa-laptop"></i>
+<p>用途例</p>
+</div>
+<ul class="use-case-list">
+<li><p>Word/PowerPoint文書の作成支援</p></li>
+<li><p>Excel分析とデータ視覚化</p></li>
+<li><p>Outlookメール整理と返信提案</p></li>
+<li><p>Teams会議の要約と議事録作成</p></li>
+</ul>
+</div>
+<div class="card chatgpt">
+<div class="card-title">
+<img alt="ChatGPT Logo" class="card-logo" src="https://page.gensparksite.com/slides_images/55a373228a2e9a53dd4085a804bb8fe7.webp"/>
+<h3 class="chatgpt-text">ChatGPT</h3>
+</div>
+<div class="section-title chatgpt-text">
+<i class="fas fa-star"></i>
+<p>強み</p>
+</div>
+<ul>
+<li><p>自然な会話能力と発想支援</p></li>
+<li><p>カスタムGPT/Appsによる拡張性</p></li>
+<li><p>クリエイティブ表現の豊かさ</p></li>
+</ul>
+<div class="section-title chatgpt-text">
+<i class="fas fa-laptop"></i>
+<p>用途例</p>
+</div>
+<ul class="use-case-list">
+<li><p>企画アイデアのブレインストーミング</p></li>
+<li><p>コピーライティング/記事生成</p></li>
+<li><p>コード開発支援と試作</p></li>
+<li><p>音声対話と自然なコミュニケーション</p></li>
+</ul>
+</div>
+</div>
+<div class="selection-guide">
+<div class="selection-title">
+<p>選択のポイント</p>
+</div>
+<div class="selection-points">
+<div class="selection-point gemini">
+<p><span class="gemini-text"><strong>Google中心の情報・調査作業</strong></span> → <strong>Gemini</strong>が最適</p>
+</div>
+<div class="selection-point copilot">
+<p><span class="copilot-text"><strong>Microsoft 365を日常的に使用</strong></span> → <strong>Copilot</strong>が最適</p>
+</div>
+<div class="selection-point chatgpt">
+<p><span class="chatgpt-text"><strong>クリエイティブ作業や柔軟な対話</strong></span> → <strong>ChatGPT</strong>が最適</p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-content">
+<p class="text-center text-gray-500 text-sm">2025年11月20日</p>
+</div>
+</div>
+</body>
+</html>
